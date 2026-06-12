@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="wrap">
+    <h1 class="title">Password Generator</h1>
+    <p class="subtitle">Build a strong, random password in one click.</p>
+
+    <div class="output-box">
+      <span id="pw-display">Click generate to start</span>
+      <button class="copy-btn" id="copy-btn" title="Copy password">&#128203;</button>
+    </div>
+
+    <div class="strength-row">
+      <div class="bars">
+        <div class="bar" id="b1"></div>
+        <div class="bar" id="b2"></div>
+        <div class="bar" id="b3"></div>
+        <div class="bar" id="b4"></div>
+      </div>
+      <span class="strength-label" id="strength-label">—</span>
+    </div>
+
+    <div class="controls">
+      <div class="ctrl-row">
+        <label class="ctrl-label" for="len-slider">Length</label>
+        <input type="range" id="len-slider" min="6" max="32" value="16" step="1" />
+        <span class="len-val" id="len-val">16</span>
+      </div>
+
+      <div class="toggle-row">
+        <span class="toggle-label">Uppercase <span class="sample">A–Z</span></span>
+        <label class="switch">
+          <input type="checkbox" id="opt-upper" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <span class="toggle-label">Lowercase <span class="sample">a–z</span></span>
+        <label class="switch">
+          <input type="checkbox" id="opt-lower" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <span class="toggle-label">Numbers <span class="sample">0–9</span></span>
+        <label class="switch">
+          <input type="checkbox" id="opt-num" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <span class="toggle-label">Symbols <span class="sample">!@#$</span></span>
+        <label class="switch">
+          <input type="checkbox" id="opt-sym" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <button class="gen-btn" id="gen-btn">&#x1F504; Generate Password</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
